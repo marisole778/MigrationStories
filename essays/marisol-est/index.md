@@ -48,9 +48,9 @@ lead-image-caption: "picture of people on a train from Mexico, migrating"
 One important aspect of my familys migration story is the hardship my grandfather faced while trying to create a better life in the United States. During my oral history interview, Martin, my father, explained that my grandfathers decision to cross the border was largely motivated by his familys financial struggles. My grandpa was one of seven children, and our family had difficulty making ends meet. Because he wanted to provide for his family, he made the difficult decision to leave our family and cross the border.
 
 
-## Subheader 1: The Journey Historical context and impacts (4-8 words)
+## Subheader 1: One of Seven 
 
-This section draws upon secondary sources and class materials to explain how the fmaily migration journey relates to the wider history of migration. What broader economic, political, or social developments globally and locally motivated the decision to migrate?  What specific economic, political, and/or social factors encouraged your family to choose a particular destination? Be sure to draw on class readings and other secondary sources here and cite them in Chicago author-date style (author last name, year of publication) with complete citation listed in References section below. 
+My familys migration story began around 1982, when my grandfather left his home in Mexico at about twenty years old. He was one of seven children, and his family was struggling to make ends meet. He became the only sibling to leave Mexico, hoping to find work and help provide for the family. Traveling with two friends, he rode a train for about a day before getting off in Ohio, where he began working in construction. His experience connects to larger patterns in U.S. history: Mexican migration for economic opportunity, the demand for Mexican labor, and the challenges undocumented immigrants faced while building a life in the United States.
 
 
 ## Subheader 2: Personal context and impact on family (4-8 words)
