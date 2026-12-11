@@ -61,7 +61,7 @@ My familys migration story began around 1982, when my grandfather left his home 
 
   {% include essay/video.html
     url="https://www.youtube.com/watch?v=XXXXXXXXXXX"
-    caption="10-25 words: who is speaking, what they describe, and a citation."
+    caption="My father talking about the hardships my grandfather went through during his migration. Interview by Marisol Estrada, ABQ, November 1, 2026."
   %}
 {% endcomment %}
 
