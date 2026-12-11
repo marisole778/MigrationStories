@@ -102,7 +102,7 @@ My familys story shows that migration can shape a persons sense of identity and 
 
 
 
-## Subheader 5: What this project taught me 
+## What this project taught me 
 
 Learning my grandfathers story helped me understand that migration is not just moving from one country to another. It can involve difficult choices, sacrifice, and hope for better opportunities. I especially appreciate learning that he was the only one of seven siblings to leave Mexico and take that chance. His experience connected my familys history to larger patterns in U.S. immigration and gave me a deeper appreciation for the opportunities and family connections that shape my life.
 
