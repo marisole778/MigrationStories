@@ -66,7 +66,7 @@ Leaving Mexico in Search of Work
 {% endcomment %}
 
 {% include essay/audio.html
-  file="voiceclip-mp3.mp3"
+  file="voiceclip-mp3.mp3" 
   caption="10-25 words: who is speaking, what they describe, and a citation. Interview by Your Name, City, Month Day, Year."
 %}
 
@@ -79,7 +79,7 @@ This decision had effects beyond my grandfather. He left his family and familiar
 
 ## Subheader 3:  Meaningful object, song, food 
 
- {% include essay/figure.html
+ {% include essay/figure.jpeg
   image="train-boy.jpeg" 
   alt="train-boy.jpeg"
   caption="My familys story connects Mexico and the United States through migration, family relationships, and a lasting sense of belonging"
