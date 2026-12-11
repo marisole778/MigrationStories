@@ -70,7 +70,7 @@ My familys migration story began around 1982, when my grandfather left his home 
   caption="My father talking about the hardships my grandfather went through during his migration. Interview by Marisol Estrada, ABQ, November 1, 2026."
 %}
 
-My father talking about the hardships my grandfather went through during his migration
+
 
 In the oral history interview, my father explains that my grandfather left Mexico because he wanted to help his family. Being one of seven children meant that his family had many people to support, and they were struggling to make ends meet. At about twenty years old, he became the only sibling to leave. He traveled with two friends, spent about a day on a train, and eventually arrived in Ohio without knowing anyone there. His first job was in construction. Because he and his friends were underpaid, they shared a room and combined their wages to afford housing.
 This decision had effects beyond my grandfather. He left his family and familiar life behind, but his goal was to create more financial opportunities for the people he cared about. His experience connects to Zayas and colleagues discussion of how migration and immigration status can affect family relationships and stability (Zayas et al. 2023). It also reflects the broader labor patterns discussed by Toth (2025). Over time, my grandfather built a life in the United States, later moved to Albuquerque, and started a family. His decision became an important part of our familys story.
