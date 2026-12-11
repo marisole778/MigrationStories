@@ -7,7 +7,7 @@
 layout: essay
 
 # Title of your project
-title: Project Mari
+title: A Journey One In Seven
 
 # Your name and course (shown under the title)
 student: Marisol Estrada
@@ -17,7 +17,7 @@ course: "US Immigration History, Fall 2026"
 kicker: "Place to Place"
 
 # One sentence that appears on the home page card and under the title
-summary: "One sentence that tells readers what your family's migration story is about."
+summary: "One of seven siblings deciding to leave everything behind for a better life, for family."
 
 # Main image: a photograph or object that introduces your family migration story.
 # Upload your image into the "images" folder next to this file, then type its file name below.
