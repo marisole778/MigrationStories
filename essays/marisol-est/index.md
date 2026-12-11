@@ -77,7 +77,8 @@ This decision had effects beyond my grandfather. He left his family and familiar
 
 
 
-## Subheader 3:  Meaningful object, song, food 
+## A Familys Reasons and Sacrifices
+
 
  {% include essay/figure.html
   image="images/train-boy.jpeg" 
@@ -92,7 +93,7 @@ The train is an important object in my familys migration story because it repres
 ## Subheader 4: 4-8 words Identity and Place in Society
 
 {% include essay/figure.html
-  image="/train-image.jpeg"
+  image="images/ohio-construction.jpeg"
   alt="train-image.jpeg"
   caption="Sample placeholder. Describe the archival image, how it relates to other migration stories, and cite its source."
 %}
