@@ -120,7 +120,9 @@ Estrada, Martin. Oral history interview by Marisol Estrada. November 1, 2026. Tr
 ### Secondary sources
 
 Molina, Natalia. 2010. In a Race All Their Own: The Quest to Make Mexicans Ineligible for U.S. Citizenship. Pacific Historical Review 79 (2): 167,201.
+
 Toth, Szimonetta. 2025. Legacy of the Bracero Program: Shaping US-Mexico Relations and Labor Immigration Policies. Pecs Journal of International and European Law 2025 (1): 46,64. https://doi.org/10.15170/PJIEL.2025.1.4.
+
 Zayas, Luis H., Guillermina Natera, Fransilvania Callejas, Georgina Miguel Esponda, Miguel Pinedo, and Jaime Fuentes-Balderrama. 2023. Two Pathways to Mexico: Forced Deportation or Voluntary Return of Parents and US Citizen Children. Family Process 62 (4): 1640,54. https://doi.org/10.1111/famp.12850.
 
  
