@@ -90,12 +90,12 @@ The train is an important object in my familys migration story because it repres
 
 
 
-## Subheader 4: 4-8 words Identity and Place in Society
+## Identity, Belonging, and Two Homes
 
 {% include essay/figure.html
   image="images/ohio-construction.jpeg"
   alt="train-image.jpeg"
-  caption="Sample placeholder. Describe the archival image, how it relates to other migration stories, and cite its source."
+  caption="My familys story connects Mexico and the United States through migration, family relationships, and a lasting sense of belonging."
 %}
 
 My familys story shows that migration can shape a persons sense of identity and belonging across places. My grandfather began a life in the United States after leaving Mexico, but remained connected to his family and home there. In the interview, my father describes visiting Mexico during school vacations and experiencing a different life on the family ranch. My grandfather later returned to Mexico and worked toward building a home there. These experiences show that belonging does not always mean choosing only one country. This connects to broader histories discussed by Molina and Zayas and colleagues. Molina explains how race and citizenship shaped the treatment and legal position of Mexicans in the United States (Molina 2010). Zayas and colleagues examine how immigration status and relocation can affect Mexican immigrant families (Zayas et al. 2023). My grandfathers experience of living and working in the United States while remaining connected to Mexico reflects these larger questions. His story shows how migration can create opportunities while bringing challenges involving legal status, family separation, and identity.
