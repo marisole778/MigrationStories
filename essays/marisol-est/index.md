@@ -80,7 +80,7 @@ This decision had effects beyond my grandfather. He left his family and familiar
 ## Subheader 3:  Meaningful object, song, food 
 
  {% include essay/figure.html
-  image="train-boy.jpeg"
+  image="train-boy.jpeg" 
   alt="Placeholder for a photograph of an important object or place"
   caption="My familys story connects Mexico and the United States through migration, family relationships, and a lasting sense of belonging"
 %}
