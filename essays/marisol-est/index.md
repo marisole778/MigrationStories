@@ -82,10 +82,11 @@ This decision had effects beyond my grandfather. He left his family and familiar
  {% include essay/figure.html
   image="train-boy.jpeg"
   alt="Placeholder for a photograph of an important object or place"
-  caption="Sample placeholder. Describe what the image shows, why it matters to the story, and where it came from."
+  caption="My familys story connects Mexico and the United States through migration, family relationships, and a lasting sense of belonging"
 %}
 
- This section describes a particular object, song, recipe, or tradition that is significant for your family migration story. Describe this item using language that evokes touch, smell, sound, sight. Describe any emotions it inspires for your family relating to the migraiton experience -- what was left behind, the journey itself, building a new life, creating new conmmunity? How does this evoke the meaning your family attaches to their migraiton story? If you cite any class materials or seconary sources, be sure to use Chicago author-date style (author last name, year of publication) with complete citation listed in References section below. 
+My familys story shows that migration can shape a persons sense of identity and belonging across places. My grandfather began a life in the United States after leaving Mexico, but remained connected to his family and home there. In the interview, my father describes visiting Mexico during school vacations and experiencing a different life on the family ranch. My grandfather later returned to Mexico and worked toward building a home there. These experiences show that belonging does not always mean choosing only one country. This connects to broader histories discussed by Molina and Zayas and colleagues. Molina explains how race and citizenship shaped the treatment and legal position of Mexicans in the United States (Molina 2010). Zayas and colleagues examine how immigration status and relocation can affect Mexican immigrant families (Zayas et al. 2023). My grandfathers experience of living and working in the United States while remaining connected to Mexico reflects these larger questions. His story shows how migration can create opportunities while bringing challenges involving legal status, family separation, and identity.
+
 
 ## Subheader 4: 4-8 words Identity and Place in Society
 
