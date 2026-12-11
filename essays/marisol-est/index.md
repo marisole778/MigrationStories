@@ -66,7 +66,7 @@ Leaving Mexico in Search of Work
 {% endcomment %}
 
 {% include essay/audio.html
-  file="voiceclip-mp3.mp3" 
+  file=voiceclip-mp3.mp3 
   caption="10-25 words: who is speaking, what they describe, and a citation. Interview by Your Name, City, Month Day, Year."
 %}
 
