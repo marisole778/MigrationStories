@@ -103,7 +103,7 @@ My familys story shows that migration can shape a persons sense of identity and 
 
 ## Subheader 5: What this project taught me 
 
-This concluding section addresses your experience of doing this project. What did you learn as a result of interviewing a family member? How does this affect your thoughts about your family, migration, and US history and society? A student would write about 70 to 85 words here.
+Learning my grandfathers story helped me understand that migration is not just moving from one country to another. It can involve difficult choices, sacrifice, and hope for better opportunities. I especially appreciate learning that he was the only one of seven siblings to leave Mexico and take that chance. His experience connected my familys history to larger patterns in U.S. immigration and gave me a deeper appreciation for the opportunities and family connections that shape my life.
 
 {% comment %}
   OPTIONAL highlighted quotation from the oral history. Paste this where you want it:
@@ -115,8 +115,12 @@ This concluding section addresses your experience of doing this project. What di
 
 ### Primary sources
 
-Last name, First name. Oral history interview. Interviewed by Your Name. City, Month Day, Year.
+Estrada, Martin. Oral history interview by Marisol Estrada. November 1, 2026. Transcript.
 
 ### Secondary sources
 
-List the articles, books, and class readings you cited, in Chicago style.
+Molina, Natalia. 2010. In a Race All Their Own: The Quest to Make Mexicans Ineligible for U.S. Citizenship. Pacific Historical Review 79 (2): 167,201.
+Toth, Szimonetta. 2025. Legacy of the Bracero Program: Shaping US-Mexico Relations and Labor Immigration Policies. Pecs Journal of International and European Law 2025 (1): 46,64. https://doi.org/10.15170/PJIEL.2025.1.4.
+Zayas, Luis H., Guillermina Natera, Fransilvania Callejas, Georgina Miguel Esponda, Miguel Pinedo, and Jaime Fuentes-Balderrama. 2023. Two Pathways to Mexico: Forced Deportation or Voluntary Return of Parents and US Citizen Children. Family Process 62 (4): 1640,54. https://doi.org/10.1111/famp.12850.
+
+ 
