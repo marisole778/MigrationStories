@@ -92,7 +92,6 @@ My familys story shows that migration can shape a persons sense of identity and 
 
 {% include essay/figure.html
   image="/essays/template/images/train-image.jpeg"
-  alt="Placeholder for an archival photograph"
   caption="Sample placeholder. Describe the archival image, how it relates to other migration stories, and cite its source."
 %}
 
