@@ -70,9 +70,11 @@ My familys migration story began around 1982, when my grandfather left his home 
   caption="10-25 words: who is speaking, what they describe, and a citation. Interview by Your Name, City, Month Day, Year."
 %}
 
-Use a sentence or two to introduce the clip and explain why you chose it.
+My father talking about the hardships my grandfather went through during his migration
 
-This sample paragraph describes the journey as a whole. Draw upon your oral history to discuss the personal goals for the family members moving to a different geographic area. Were there personal push (motivations to leave), pull (motivations to move to the destination), or chain migration (family/community connections) factors for migration? What specific opportunities, challenges, disruptions, changes resulted for specific famliy members? How did it meet expectations or require adjustments? Be as specific as you can.  Cite relevant class sources explains how this relates to broader patterns of migration history using  Chicago author-date style (author last name, year of publication) with complete citation listed in References section below. 
+In the oral history interview, my father explains that my grandfather left Mexico because he wanted to help his family. Being one of seven children meant that his family had many people to support, and they were struggling to make ends meet. At about twenty years old, he became the only sibling to leave. He traveled with two friends, spent about a day on a train, and eventually arrived in Ohio without knowing anyone there. His first job was in construction. Because he and his friends were underpaid, they shared a room and combined their wages to afford housing.
+This decision had effects beyond my grandfather. He left his family and familiar life behind, but his goal was to create more financial opportunities for the people he cared about. His experience connects to Zayas and colleagues discussion of how migration and immigration status can affect family relationships and stability (Zayas et al. 2023). It also reflects the broader labor patterns discussed by Toth (2025). Over time, my grandfather built a life in the United States, later moved to Albuquerque, and started a family. His decision became an important part of our familys story.
+
 
 
 ## Subheader 3:  Meaningful object, song, food 
