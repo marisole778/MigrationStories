@@ -66,7 +66,7 @@ My familys migration story began around 1982, when my grandfather left his home 
 {% endcomment %}
 
 {% include essay/audio.html
-  file="voiceclip-mp3.mp3" 
+  file="audio/voiceclip-mp3.mp3" 
   caption="10-25 words: who is speaking, what they describe, and a citation. Interview by Your Name, City, Month Day, Year."
 %}
 
