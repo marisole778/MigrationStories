@@ -17,7 +17,7 @@ course: "US Immigration History, Fall 2026"
 kicker: "Place to Place"
 
 # One sentence that appears on the home page card and under the title
-summary: "One of seven siblings deciding to leave everything behind for a better life, for family."
+summary: "One of seven siblings deciding to leave everything behind for a better life for family."
 
 # Main image: a photograph or object that introduces your family migration story.
 # Upload your image into the "images" folder next to this file, then type its file name below.
